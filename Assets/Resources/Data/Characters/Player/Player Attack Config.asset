@@ -1,0 +1,75 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 889bf25944c95b74e8cba3640d910097, type: 3}
+  m_Name: Player Attack Config
+  m_EditorClassIdentifier: 
+  CurrentAttack:
+    AttackName: 
+    AttackDamageMultiple: 0
+    AttackDirection: {x: 0, y: 0, z: 0}
+    AttackDistance: {x: 0, y: 0, z: 0}
+    StunTime: 0
+    VFX:
+      index: 0
+      VFXprefab: {fileID: 0}
+  SwordCombo:
+  - AttackName: SwordCombo1
+    AttackDamageMultiple: 1
+    AttackDirection: {x: 0, y: 0, z: 1}
+    AttackDistance: {x: 0, y: 0, z: 1}
+    StunTime: 0.2
+    VFX:
+      index: 1
+      VFXprefab: {fileID: 8899301894490556787, guid: 90e3f3ccb93fbfc4ab453de3c8c77188, type: 3}
+  - AttackName: SwordCombo2
+    AttackDamageMultiple: 1
+    AttackDirection: {x: 0, y: 0, z: 1}
+    AttackDistance: {x: 0, y: 0, z: 1}
+    StunTime: 0.3
+    VFX:
+      index: 2
+      VFXprefab: {fileID: 4484452794216593673, guid: 6c5d22f9509ad9a499aaaefd230f7d15, type: 3}
+  - AttackName: SwordCombo3
+    AttackDamageMultiple: 1
+    AttackDirection: {x: 0, y: 0, z: 1}
+    AttackDistance: {x: 0, y: 0, z: 1}
+    StunTime: 0.2
+    VFX:
+      index: 3
+      VFXprefab: {fileID: 3733498514552728981, guid: 60e78dc78c587574ab79cb72438c2a4d, type: 3}
+  - AttackName: SwordCombo4
+    AttackDamageMultiple: 2
+    AttackDirection: {x: 0, y: 0, z: 3}
+    AttackDistance: {x: 0, y: 0, z: 2}
+    StunTime: 0.3
+    VFX:
+      index: 4
+      VFXprefab: {fileID: 6145323600130802759, guid: ecf98db4295243b49bcef9477c0a570b, type: 3}
+  SwordAvoidAttack:
+    AttackName: SwordAvoidAttack
+    AttackDamageMultiple: 1
+    AttackDirection: {x: 0, y: 0, z: 2}
+    AttackDistance: {x: 0, y: 0, z: 2}
+    StunTime: 0.2
+    VFX:
+      index: 5
+      VFXprefab: {fileID: 5199847912417671109, guid: 5b8663cc956b23d4e9134739ccd751ef, type: 3}
+  SwordJumpAttack:
+    AttackName: SwordJumpAttack
+    AttackDamageMultiple: 1
+    AttackDirection: {x: 0, y: 0, z: 0}
+    AttackDistance: {x: 0, y: 0, z: 0}
+    StunTime: 0
+    VFX:
+      index: 0
+      VFXprefab: {fileID: 0}
+  AllSwordAttack: []

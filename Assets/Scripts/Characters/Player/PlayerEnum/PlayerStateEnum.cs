@@ -1,0 +1,35 @@
+using UnityEngine;
+
+public enum PlayerStateEnum
+{
+        Idle,
+        Walk,
+        Run,
+        Sprint,
+        SprintStop,
+        Jump,
+        JumpEnd,
+        Fall,
+        Equip,
+        UnEquip,
+        Avoid,
+        Hit,
+        Defense,
+        DefenseLoop,
+        DefenseHit,
+        DefenseEnd,
+        Sword,
+        SwordIdle,
+        SwordRunStart,
+        SwordRun,
+        SwordRunEnd,
+        SwordJump,
+        SwordFall,
+        SwordJumpEnd,
+        SwordJumpAttack,
+        SwordAirAttack,
+        SwordLandAttack,
+        SwordAttack,
+        SwordAvoidAttack,
+
+}

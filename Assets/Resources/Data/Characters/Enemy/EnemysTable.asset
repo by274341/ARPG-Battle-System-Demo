@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a3e365167abd5bc4ebd2bfd634280e77, type: 3}
+  m_Name: EnemysTable
+  m_EditorClassIdentifier: 
+  enemyMaskList:
+  - index: 0
+    spawnObj: {fileID: 4575180691412864395, guid: e8f30b97dd53f904881ac3fbfa9752fe, type: 3}
+    spawnTag: 1

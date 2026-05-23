@@ -1,0 +1,337 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f21d38c6b5bfeb642bca1f2349e87d4c, type: 3}
+  m_Name: PackageTable
+  m_EditorClassIdentifier: 
+  DataList:
+  - id: 0
+    type: 1
+    star: 1
+    name: "\u6781\u5BD2\u4E4B\u5251"
+    gain: 0
+    description: "\u6563\u53D1\u51CC\u51BD\u7684\u6781\u5BD2\u4E4B\u6C14\uFF0C\u80FD\u9020\u6210\u51B0\u51BB\u4F24\u5BB3\u3002"
+    skillDescription: "\u5173\u4E8E\u6781\u5BD2\u4E4B\u5251\u7684\u6280\u80FD\u63CF\u8FF0\u3002"
+    imagePath: "Image/UI/Weapon/\u6B66\u5668_01"
+    num: 1
+    canOverlay: 0
+    spawnMask:
+      index: 0
+      spawnObj: {fileID: 2788850415578426925, guid: 51c6f8bd1635e0743bfe05f36d7c9b8f, type: 3}
+      spawnTag: 0
+  - id: 1
+    type: 1
+    star: 2
+    name: "\u86C7\u4E4B\u5315\u9996"
+    gain: 0
+    description: "\u6BD2\u86C7\u822C\u5371\u9669\u7684\u6B66\u5668\uFF0C\u80FD\u9020\u6210\u5267\u6BD2\u4F24\u5BB3\u3002"
+    skillDescription: "\u5173\u4E8E\u86C7\u4E4B\u5315\u9996\u7684\u6280\u80FD\u63CF\u8FF0\u3002"
+    imagePath: "Image/UI/Weapon/\u6B66\u5668_02"
+    num: 1
+    canOverlay: 0
+    spawnMask:
+      index: 1
+      spawnObj: {fileID: 2788850415578426925, guid: 51c6f8bd1635e0743bfe05f36d7c9b8f, type: 3}
+      spawnTag: 0
+  - id: 2
+    type: 1
+    star: 2
+    name: "\u7D2B\u5149\u5DE8\u5251"
+    gain: 0
+    description: "\u6CDB\u7740\u7D2B\u5149\u7684\u5DE8\u5251\uFF0C\u80FD\u5BF9\u654C\u4EBA\u9020\u6210\u91CD\u51FB\u3002"
+    skillDescription: "\u5173\u4E8E\u7D2B\u5149\u5DE8\u5251\u7684\u6280\u80FD\u63CF\u8FF0\u3002"
+    imagePath: "Image/UI/Weapon/\u6B66\u5668_03"
+    num: 1
+    canOverlay: 0
+    spawnMask:
+      index: 2
+      spawnObj: {fileID: 2788850415578426925, guid: 51c6f8bd1635e0743bfe05f36d7c9b8f, type: 3}
+      spawnTag: 0
+  - id: 3
+    type: 1
+    star: 3
+    name: "\u7C89\u788E\u957F\u77DB"
+    gain: 0
+    description: "\u80FD\u591F\u7C89\u788E\u4E00\u5207\u7684\u957F\u77DB\uFF0C\u540D\u5B57\u548C\u5916\u89C2\u90FD\u5E26\u70B9\u7C89\u8272\u3002"
+    skillDescription: "\u5173\u4E8E\u7C89\u788E\u957F\u77DB\u7684\u6280\u80FD\u63CF\u8FF0\u3002"
+    imagePath: "Image/UI/Weapon/\u6B66\u5668_04"
+    num: 1
+    canOverlay: 0
+    spawnMask:
+      index: 3
+      spawnObj: {fileID: 2788850415578426925, guid: 51c6f8bd1635e0743bfe05f36d7c9b8f, type: 3}
+      spawnTag: 0
+  - id: 4
+    type: 1
+    star: 4
+    name: "\u5149\u4E4B\u5251"
+    gain: 0
+    description: "\u5149\u660E\u548C\u9ED1\u6697\u7684\u4EA4\u6C47\uFF0C\u65E0\u6BD4\u5F3A\u5927\u7684\u6B66\u5668\u3002"
+    skillDescription: "\u5173\u4E8E\u5149\u4E4B\u5251\u7684\u6280\u80FD\u63CF\u8FF0\u3002"
+    imagePath: "Image/UI/Weapon/\u6B66\u5668_05"
+    num: 1
+    canOverlay: 0
+    spawnMask:
+      index: 4
+      spawnObj: {fileID: 2788850415578426925, guid: 51c6f8bd1635e0743bfe05f36d7c9b8f, type: 3}
+      spawnTag: 0
+  - id: 5
+    type: 1
+    star: 1
+    name: "\u65E0\u7528\u5927\u5200"
+    gain: 0
+    description: "\u5F88\u666E\u901A\u7684\u4E00\u628A\u5200\uFF0C\u6CA1\u6709\u4EC0\u4E48\u503C\u5F97\u63D0\u7684\u3002"
+    skillDescription: "\u5173\u4E8E\u65E0\u7528\u5927\u5200\u7684\u6280\u80FD\u63CF\u8FF0\u3002"
+    imagePath: "Image/UI/Weapon/\u6B66\u5668_06"
+    num: 1
+    canOverlay: 0
+    spawnMask:
+      index: 5
+      spawnObj: {fileID: 2788850415578426925, guid: 51c6f8bd1635e0743bfe05f36d7c9b8f, type: 3}
+      spawnTag: 0
+  - id: 6
+    type: 1
+    star: 5
+    name: "\u66F2\u5200"
+    gain: 0
+    description: "\u548C\u540D\u5B57\u4E00\u6837\uFF0C\u5F2F\u5F2F\u66F2\u66F2\u7684\u5200\u3002"
+    skillDescription: "\u5173\u4E8E\u66F2\u5200\u7684\u6280\u80FD\u63CF\u8FF0\u3002"
+    imagePath: "Image/UI/Weapon/\u6B66\u5668_07"
+    num: 1
+    canOverlay: 0
+    spawnMask:
+      index: 6
+      spawnObj: {fileID: 2788850415578426925, guid: 51c6f8bd1635e0743bfe05f36d7c9b8f, type: 3}
+      spawnTag: 0
+  - id: 7
+    type: 1
+    star: 5
+    name: "\u9F99\u7259"
+    gain: 0
+    description: "\u53E4\u4EE3\u9A91\u58EB\u6218\u80DC\u5DE8\u9F99\u540E\uFF0C\u7528\u9F99\u7259\u953B\u9020\u800C\u6210\uFF0C\u575A\u97E7\u65E0\u6BD4\u3002"
+    skillDescription: "\u5173\u4E8E\u9F99\u7259\u7684\u6280\u80FD\u63CF\u8FF0\u3002"
+    imagePath: "Image/UI/Weapon/\u6B66\u5668_08"
+    num: 1
+    canOverlay: 0
+    spawnMask:
+      index: 7
+      spawnObj: {fileID: 2788850415578426925, guid: 51c6f8bd1635e0743bfe05f36d7c9b8f, type: 3}
+      spawnTag: 0
+  - id: 8
+    type: 2
+    star: 1
+    name: "\u98DF\u726901"
+    gain: 0.3
+    description: "\u770B\u8D77\u6765\u8FD8\u53EF\u4EE5\u3002"
+    skillDescription: "\u53EF\u4EE5\u8BA9\u4F7F\u7528\u8005\u56DE\u590D\u5C11\u91CF\u751F\u547D\u503C\u3002"
+    imagePath: "Image/UI/Food/\u98DF\u726901"
+    num: 1
+    canOverlay: 1
+    spawnMask:
+      index: 8
+      spawnObj: {fileID: 2788850415578426925, guid: 51c6f8bd1635e0743bfe05f36d7c9b8f, type: 3}
+      spawnTag: 0
+  - id: 9
+    type: 2
+    star: 1
+    name: "\u98DF\u726902"
+    gain: 0.3
+    description: "\u770B\u8D77\u6765\u8FD8\u53EF\u4EE5\u3002"
+    skillDescription: "\u53EF\u4EE5\u8BA9\u4F7F\u7528\u8005\u56DE\u590D\u5C11\u91CF\u751F\u547D\u503C\u3002"
+    imagePath: "Image/UI/Food/\u98DF\u726902"
+    num: 1
+    canOverlay: 1
+    spawnMask:
+      index: 9
+      spawnObj: {fileID: 2788850415578426925, guid: 51c6f8bd1635e0743bfe05f36d7c9b8f, type: 3}
+      spawnTag: 0
+  - id: 10
+    type: 2
+    star: 2
+    name: "\u98DF\u726903"
+    gain: 0.5
+    description: "\u770B\u8D77\u6765\u5F88\u7F8E\u5473\u3002"
+    skillDescription: "\u53EF\u4EE5\u8BA9\u4F7F\u7528\u8005\u56DE\u590D\u9002\u91CF\u751F\u547D\u503C\u3002"
+    imagePath: "Image/UI/Food/\u98DF\u726903"
+    num: 1
+    canOverlay: 1
+    spawnMask:
+      index: 10
+      spawnObj: {fileID: 2788850415578426925, guid: 51c6f8bd1635e0743bfe05f36d7c9b8f, type: 3}
+      spawnTag: 0
+  - id: 11
+    type: 2
+    star: 2
+    name: "\u98DF\u726904"
+    gain: 0.5
+    description: "\u770B\u8D77\u6765\u5F88\u7F8E\u5473\u3002"
+    skillDescription: "\u53EF\u4EE5\u8BA9\u4F7F\u7528\u8005\u56DE\u590D\u9002\u91CF\u751F\u547D\u503C\u3002"
+    imagePath: "Image/UI/Food/\u98DF\u726904"
+    num: 1
+    canOverlay: 1
+    spawnMask:
+      index: 11
+      spawnObj: {fileID: 2788850415578426925, guid: 51c6f8bd1635e0743bfe05f36d7c9b8f, type: 3}
+      spawnTag: 0
+  - id: 12
+    type: 2
+    star: 3
+    name: "\u98DF\u726905"
+    gain: 0.7
+    description: "\u770B\u8D77\u6765\u975E\u5E38\u7F8E\u5473\u3002"
+    skillDescription: "\u53EF\u4EE5\u8BA9\u4F7F\u7528\u8005\u56DE\u590D\u5927\u91CF\u751F\u547D\u503C\u3002"
+    imagePath: "Image/UI/Food/\u98DF\u726905"
+    num: 1
+    canOverlay: 1
+    spawnMask:
+      index: 12
+      spawnObj: {fileID: 2788850415578426925, guid: 51c6f8bd1635e0743bfe05f36d7c9b8f, type: 3}
+      spawnTag: 0
+  - id: 13
+    type: 2
+    star: 3
+    name: "\u98DF\u726906"
+    gain: 0.7
+    description: "\u770B\u8D77\u6765\u975E\u5E38\u7F8E\u5473\u3002"
+    skillDescription: "\u53EF\u4EE5\u8BA9\u4F7F\u7528\u8005\u56DE\u590D\u5927\u91CF\u751F\u547D\u503C\u3002"
+    imagePath: "Image/UI/Food/\u98DF\u726906"
+    num: 1
+    canOverlay: 1
+    spawnMask:
+      index: 13
+      spawnObj: {fileID: 2788850415578426925, guid: 51c6f8bd1635e0743bfe05f36d7c9b8f, type: 3}
+      spawnTag: 0
+  - id: 14
+    type: 2
+    star: 4
+    name: "\u98DF\u726907"
+    gain: 1
+    description: "\u770B\u8D77\u6765\u8D85\u7EA7\u7F8E\u5473\u3002"
+    skillDescription: "\u53EF\u4EE5\u8BA9\u4F7F\u7528\u8005\u56DE\u590D\u5168\u90E8\u751F\u547D\u503C\u3002"
+    imagePath: "Image/UI/Food/\u98DF\u726907"
+    num: 1
+    canOverlay: 1
+    spawnMask:
+      index: 14
+      spawnObj: {fileID: 2788850415578426925, guid: 51c6f8bd1635e0743bfe05f36d7c9b8f, type: 3}
+      spawnTag: 0
+  - id: 15
+    type: 2
+    star: 4
+    name: "\u98DF\u726908"
+    gain: 1
+    description: "\u770B\u8D77\u6765\u8D85\u7EA7\u7F8E\u5473\u3002"
+    skillDescription: "\u53EF\u4EE5\u8BA9\u4F7F\u7528\u8005\u56DE\u590D\u5168\u90E8\u751F\u547D\u503C\u3002"
+    imagePath: "Image/UI/Food/\u98DF\u726908"
+    num: 1
+    canOverlay: 1
+    spawnMask:
+      index: 15
+      spawnObj: {fileID: 2788850415578426925, guid: 51c6f8bd1635e0743bfe05f36d7c9b8f, type: 3}
+      spawnTag: 0
+  - id: 16
+    type: 3
+    star: 2
+    name: "\u98DF\u726909"
+    gain: 0.3
+    description: "\u770B\u8D77\u6765\u8FD8\u53EF\u4EE5\u3002"
+    skillDescription: "\u53EF\u4EE5\u8BA9\u4F7F\u7528\u8005\u589E\u52A0\u4E00\u70B9\u529B\u91CF\u3002"
+    imagePath: "Image/UI/Food/\u98DF\u726909"
+    num: 1
+    canOverlay: 1
+    spawnMask:
+      index: 16
+      spawnObj: {fileID: 2788850415578426925, guid: 51c6f8bd1635e0743bfe05f36d7c9b8f, type: 3}
+      spawnTag: 0
+  - id: 17
+    type: 3
+    star: 2
+    name: "\u98DF\u726910"
+    gain: 0.3
+    description: "\u770B\u8D77\u6765\u8FD8\u53EF\u4EE5\u3002"
+    skillDescription: "\u53EF\u4EE5\u8BA9\u4F7F\u7528\u8005\u589E\u52A0\u4E00\u70B9\u529B\u91CF\u3002"
+    imagePath: "Image/UI/Food/\u98DF\u726910"
+    num: 1
+    canOverlay: 1
+    spawnMask:
+      index: 17
+      spawnObj: {fileID: 2788850415578426925, guid: 51c6f8bd1635e0743bfe05f36d7c9b8f, type: 3}
+      spawnTag: 0
+  - id: 18
+    type: 3
+    star: 3
+    name: "\u98DF\u726911"
+    gain: 0.5
+    description: "\u770B\u8D77\u6765\u5F88\u7F8E\u5473\u3002"
+    skillDescription: "\u53EF\u4EE5\u8BA9\u4F7F\u7528\u8005\u589E\u52A0\u4E00\u4E9B\u529B\u91CF\u3002"
+    imagePath: "Image/UI/Food/\u98DF\u726911"
+    num: 1
+    canOverlay: 1
+    spawnMask:
+      index: 18
+      spawnObj: {fileID: 2788850415578426925, guid: 51c6f8bd1635e0743bfe05f36d7c9b8f, type: 3}
+      spawnTag: 0
+  - id: 19
+    type: 3
+    star: 3
+    name: "\u98DF\u726912"
+    gain: 0.5
+    description: "\u770B\u8D77\u6765\u5F88\u7F8E\u5473\u3002"
+    skillDescription: "\u53EF\u4EE5\u8BA9\u4F7F\u7528\u8005\u589E\u52A0\u4E00\u4E9B\u529B\u91CF\u3002"
+    imagePath: "Image/UI/Food/\u98DF\u726912"
+    num: 1
+    canOverlay: 1
+    spawnMask:
+      index: 19
+      spawnObj: {fileID: 2788850415578426925, guid: 51c6f8bd1635e0743bfe05f36d7c9b8f, type: 3}
+      spawnTag: 0
+  - id: 20
+    type: 3
+    star: 4
+    name: "\u98DF\u726913"
+    gain: 0.7
+    description: "\u770B\u8D77\u6765\u975E\u5E38\u7F8E\u5473\u3002"
+    skillDescription: "\u53EF\u4EE5\u8BA9\u4F7F\u7528\u8005\u589E\u52A0\u5927\u91CF\u529B\u91CF\u3002"
+    imagePath: "Image/UI/Food/\u98DF\u726913"
+    num: 1
+    canOverlay: 1
+    spawnMask:
+      index: 20
+      spawnObj: {fileID: 2788850415578426925, guid: 51c6f8bd1635e0743bfe05f36d7c9b8f, type: 3}
+      spawnTag: 0
+  - id: 21
+    type: 3
+    star: 4
+    name: "\u98DF\u726914"
+    gain: 0.7
+    description: "\u770B\u8D77\u6765\u975E\u5E38\u7F8E\u5473\u3002"
+    skillDescription: "\u53EF\u4EE5\u8BA9\u4F7F\u7528\u8005\u589E\u52A0\u5927\u91CF\u529B\u91CF\u3002"
+    imagePath: "Image/UI/Food/\u98DF\u726914"
+    num: 1
+    canOverlay: 1
+    spawnMask:
+      index: 21
+      spawnObj: {fileID: 2788850415578426925, guid: 51c6f8bd1635e0743bfe05f36d7c9b8f, type: 3}
+      spawnTag: 0
+  - id: 22
+    type: 0
+    star: 5
+    name: "\u98DF\u726915"
+    gain: 1
+    description: "\u65E0\u6CD5\u5F62\u5BB9\u7684\u7F8E\u5473\u3002"
+    skillDescription: "\u53EF\u4EE5\u8BA9\u4F7F\u7528\u8005\u589E\u52A0\u5927\u91CF\u529B\u91CF\u540C\u65F6\u56DE\u590D\u5168\u90E8\u751F\u547D\u503C\u3002"
+    imagePath: "Image/UI/Food/\u98DF\u726915"
+    num: 1
+    canOverlay: 1
+    spawnMask:
+      index: 22
+      spawnObj: {fileID: 2788850415578426925, guid: 51c6f8bd1635e0743bfe05f36d7c9b8f, type: 3}
+      spawnTag: 0

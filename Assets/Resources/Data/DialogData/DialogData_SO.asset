@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 03d65f7a9b120154ca504522d69f99ef, type: 3}
+  m_Name: DialogData_SO
+  m_EditorClassIdentifier: 
+  dialogDataList:
+  - dialogName: "\u6D4B\u8BD5\u5BF9\u8BDD"
+    textAsset: {fileID: 4900000, guid: 57bef4fffe1fff945b651c2daa63cf3f, type: 3}
+    dialogIndexForNoComplete: 2
+    dialogIndexForComplete: 6
+    startQuestID: 1
+  - dialogName: "\u521D\u59CB\u5BF9\u8BDD"
+    textAsset: {fileID: 4900000, guid: 1e45b812e2b65a44ca743e0525842d5f, type: 3}
+    dialogIndexForNoComplete: 0
+    dialogIndexForComplete: 0
+    startQuestID: 0

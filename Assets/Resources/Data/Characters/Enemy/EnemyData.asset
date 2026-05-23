@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 646f7b39b23a5844486aca03d0b70485, type: 3}
+  m_Name: EnemyData
+  m_EditorClassIdentifier: 
+  baseData:
+    gravity: -9.8
+    groundGravity: -0.5
+    rotateTimer: 2
+    groundedLayerMask:
+      serializedVersion: 2
+      m_Bits: 8
+  groundedData:
+    BaseSpeed: 4
+    WalkSpeedModifier: 0.5
+  battleData:
+    NormalAttack:
+      AttackName: NormalAttack
+      AttackMoveDistance: 2
+      AttackMoveDistanceY: 0
+    LightAttack:
+      AttackName: LightAttack
+      AttackMoveDistance: 2
+      AttackMoveDistanceY: 0
+    AfarAttack:
+      AttackName: AfarAttack1
+      AttackMoveDistance: 0
+      AttackMoveDistanceY: 0
+    MidAttackForward:
+      AttackName: MidAttackForward
+      AttackMoveDistance: 3
+      AttackMoveDistanceY: 0
+    MidAttackJumpBack:
+      AttackName: MidAttackJumpBack
+      AttackMoveDistance: 5
+      AttackMoveDistanceY: 0
+    ConfrontationTimer: 0
+    NormalAttackRadius: 0
+    LightAttackRadius: 0
+    AfarAttackRadius: 0
+    OutRadius: 0
+    swordIndex: 0
+    swordSpawnRadius: 5

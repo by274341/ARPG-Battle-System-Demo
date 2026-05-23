@@ -1,0 +1,75 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 49b11391383047646ba2132d9a9c8d89, type: 3}
+  m_Name: PlayerData
+  m_EditorClassIdentifier: 
+  baseData:
+    gravity: -15
+    groundGravity: -0.5
+    rotateSpeed: 5
+    groundedLayerMask:
+      serializedVersion: 2
+      m_Bits: 8
+    test: 0
+  groundedData:
+    BaseSpeed: 6
+    IdleSpeedModifier: 0
+    RunSpeedModifier: 1
+    JumpSpeedModifier: 7
+    SprintSpeedModifier: 2
+    SprintStopMove: 2
+    CheckGroundDistance: 1
+  airborneData:
+    JumpEndSpeedModifier: 0.75
+  battleData:
+    equipSpeedModifier: 0.2
+    unEquipSpeedModifier: 0.2
+    avoidSpeedModifier: 6
+    isAvoid: 1
+    staminaAvoidCost: 10
+    perfectAvoidTimeScale: 0.3
+    perfectAvoidDuration: 0.3
+    SwordIdleSpeedModifier: 0
+    SwordRunSpeedModifier: 1
+    SwordRunEndSpeedModifier: 0.5
+    SwordCombo:
+    - AttackName: SwordCombo1
+      AttackMoveDistance: 2
+      AttackMoveDistanceY: 0
+    - AttackName: SwordCombo2
+      AttackMoveDistance: 3
+      AttackMoveDistanceY: 0
+    - AttackName: SwordCombo3
+      AttackMoveDistance: 2
+      AttackMoveDistanceY: 0
+    - AttackName: SwordCombo4
+      AttackMoveDistance: 3
+      AttackMoveDistanceY: 0
+    SwordAvoidAttack:
+      AttackName: SwordAvoidAttack
+      AttackMoveDistance: 2
+      AttackMoveDistanceY: 0
+    SwordJumpAttack:
+      AttackName: JumpAttack01
+      AttackMoveDistance: 0
+      AttackMoveDistanceY: 7
+    SwordClip:
+    - {fileID: 8300000, guid: e52f98a839fbcd24d955a8bae630d5a9, type: 3}
+    - {fileID: 8300000, guid: c7dc2c2153daf094893c0e6bacae9e3e, type: 3}
+    - {fileID: 8300000, guid: cb482256dda318446892d97c385f3a1a, type: 3}
+    - {fileID: 8300000, guid: a4c8798901a60f14f8de504f205ba104, type: 3}
+    finishSwordAttackClip: {fileID: 8300000, guid: 10b69b6227ab8234cbe2a42972b6c7fe, type: 3}
+    AttackNormalDamageModifier: 5
+    DefenseLoopSpeedModifier: 0
+    DefenseHitSpeedMidifier: 1
+    DefenseHitRotationSpeed: 4
+    canBeUpdateDefense: 0
